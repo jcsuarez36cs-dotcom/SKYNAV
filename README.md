@@ -1,1 +1,2 @@
-# SKYNAV
+# SkywayNavigator
+Seismic navigational app
